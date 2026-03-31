@@ -1,3 +1,5 @@
+.gitnexus
+
 # Dependencies
 node_modules/
 
@@ -41,5 +43,3 @@ bun.lockb
 # Temporary files
 tmp/
 temp/
-
-
